@@ -1,7 +1,7 @@
 "use client";                           // Next.js: componente de cliente (usa estado/eventos del navegador)
 
 import { useState } from "react";        // Hook de React para estado local
-import { Task } from "@/entities/task";  // Tipo de dominio (sugerencia: import type { Task } ... para type-only)
+import { Task } from "@/entites/task";  // Tipo de dominio (sugerencia: import type { Task } ... para type-only)
 import { AddTaskForm } from "@/features/add-task"; // Feature que emite la intención de añadir tarea
 
 export function TaskList() {             // Widget/página que orquesta formulario + lista
