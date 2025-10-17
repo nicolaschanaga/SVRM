@@ -18,9 +18,14 @@
         "name": "next"
       }
     ],
+    "baseUrl": ".",
     "paths": {
-      "@/*": ["./src/*"]
-    }
+      "@/*": ["./src/*"],
+      "@/app/*": ["./src/app/*"],
+      "@/widgets/*": ["./src/app/widgets/*"],
+      "@/entities/*": ["./src/app/entities/*"],
+      "@/features/*": ["./src/app/features/*"],
+      "@/pages/*": ["./src/app/pages-todo/*"]     }
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
   "exclude": ["node_modules"]
